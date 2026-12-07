@@ -1,15 +1,14 @@
-
 <?php
 
-use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\AuthController;
 use App\Http\Controllers\Admin\DashboardController;
-use App\Http\Controllers\Admin\UserController;
-use App\Http\Controllers\Admin\QuestionnaireController as AdminQuestionnaireController;
 use App\Http\Controllers\Admin\QuestionController;
-use App\Http\Controllers\User\QuestionnaireController as UserQuestionnaireController;
-use App\Http\Controllers\User\AttemptController;
+use App\Http\Controllers\Admin\QuestionnaireController as AdminQuestionnaireController;
 use App\Http\Controllers\Admin\ResultController;
+use App\Http\Controllers\Admin\UserController;
+use App\Http\Controllers\AuthController;
+use App\Http\Controllers\User\AttemptController;
+use App\Http\Controllers\User\QuestionnaireController as UserQuestionnaireController;
+use Illuminate\Support\Facades\Route;
 
 Route::middleware('guest')->group(function () {
 

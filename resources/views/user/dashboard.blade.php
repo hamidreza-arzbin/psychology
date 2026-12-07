@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>پنل کاربری | روان‌سنج</title>
+    <title>پنل کاربری | سنجش</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -166,7 +166,7 @@
 <nav class="topbar d-flex justify-content-between align-items-center">
     <div class="brand">
         <i class="bi bi-stars"></i>
-        روان‌سنج
+        سنجش
     </div>
 
     <form action="{{ route('logout') }}" method="POST">
@@ -189,7 +189,7 @@
             </h3>
 
             <p class="mb-0 opacity-75">
-                به روان‌سنج خوش آمدید. آزمون موردنظر خود را انتخاب کنید.
+                به سنجش خوش آمدید. آزمون موردنظر خود را انتخاب کنید.
             </p>
         </div>
     </div>
@@ -343,7 +343,7 @@
     </div>
 
     <div class="text-center muted mt-5">
-        روان‌سنج | سامانه ارزیابی و سنجش روان‌شناختی
+        سنجش | سامانه ارزیابی و سنجش
     </div>
 
 </div>

@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>@yield('title', 'پنل مدیریت') | روان‌سنج</title>
+    <title>@yield('title', 'پنل مدیریت') | سنجش</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
 
@@ -244,7 +244,7 @@
         <div class="brand-icon">✦</div>
 
         <div>
-            <div class="brand-name">روان‌سنج</div>
+            <div class="brand-name">سنجش</div>
             <small class="text-white-50">سامانه ارزیابی روان‌شناختی</small>
         </div>
     </div>
@@ -314,7 +314,7 @@
 
             <div>
                 <div class="fw-bold">@yield('page-title', 'داشبورد')</div>
-                <small class="text-secondary">مدیریت سامانه روان‌سنج</small>
+                <small class="text-secondary">مدیریت سامانه سنجش</small>
             </div>
         </div>
 

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>نتیجه آزمون | روان‌سنج</title>
+    <title>نتیجه آزمون | سنجش</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -107,7 +107,7 @@
 <nav class="topbar d-flex justify-content-between align-items-center">
     <div class="brand">
         <i class="bi bi-stars"></i>
-        روان‌سنج
+        سنجش
     </div>
 
     <a href="{{ route('user.dashboard') }}"
@@ -211,7 +211,7 @@
     </div>
 
     <div class="text-center muted mt-4">
-        روان‌سنج | سامانه ارزیابی و سنجش روان‌شناختی
+        سنجش | سامانه ارزیابی و سنجش
     </div>
 
 </div>

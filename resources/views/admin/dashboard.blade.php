@@ -7,7 +7,7 @@
 
     <div class="mb-4">
         <h4 class="fw-bold">نمای کلی سامانه 👋</h4>
-        <p class="text-secondary">خلاصه‌ای از وضعیت سامانه روان‌سنج در یک نگاه.</p>
+        <p class="text-secondary">خلاصه‌ای از وضعیت سامانه سنجش در یک نگاه.</p>
     </div>
 
     <div class="row g-3 mb-4">

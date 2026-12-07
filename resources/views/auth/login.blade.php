@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>ورود به سامانه | روان‌سنج</title>
+    <title>ورود به سامانه | سنجش</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
 
@@ -117,7 +117,7 @@
 
         <div class="brand-icon">✦</div>
 
-        <h2 class="fw-bold mb-3">روان‌سنج</h2>
+        <h2 class="fw-bold mb-3">سنجش</h2>
 
         <p class="info-line">
             به سامانه ارزیابی و پرسش‌نامه‌های روان‌شناختی خوش آمدید.
